@@ -6,7 +6,7 @@
 
 - `build` assets were excluded from being consumed.
 
-- A dependency is causing VersionInfoGenerator to flow to your project, most likely because they don't have `PrivateAssets="all"` on their `<PackageReference Include="VersionInfoGenerator">` tag.
+- A dependency is causing VersionInfoGenerator to be inherited by your project, most likely because they don't have `PrivateAssets="all"` on their `<PackageReference Include="VersionInfoGenerator">` tag.
 
 ## VIG1000
 
