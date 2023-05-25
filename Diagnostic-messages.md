@@ -21,3 +21,11 @@
 ## VIG1100
 
 **Message**: the supplied version doesn't match the expected `Major.Minor.Patch` format as defined per [SemVer 2.0](https://semver.org)
+
+## VIG1101
+
+**Message**: ConsoleOutput pollution detected; see https://github.com/dotnet/msbuild/issues/4194
+
+**Possible fix**:
+
+- Linux: enable the `en_US.UTF-8` locale on your system
